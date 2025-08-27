@@ -50,6 +50,8 @@ export default function Home() {
             Read our docs
           </a>
         </div>
+
+        <div className="ms-4 md:ms-8 lg:ms-12 xl:ms-16">margin-start test</div>
       </main>
       <footer className="row-start-3 flex gap-[24px] flex-wrap items-center justify-center">
         <a
